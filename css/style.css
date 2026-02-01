@@ -1,0 +1,38 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+body{
+    padding: 80px;
+    background-color: gray;
+}
+.memo10{
+    background-color: rgba(163,163,163, 0.532);
+}
+#memo{
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+.memo1{
+    color: blue;
+    margin-left: 30px;
+    
+    
+    
+}
+.memo2{
+    width: 200px;
+    height: 300px;
+}
+.memo3{
+     width: 200px;
+    height: 300px;
+
+}
+.memo4{
+     width: 200px;
+    height: 300px;
+
+}
